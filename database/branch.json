@@ -1,0 +1,171 @@
+{
+  "HO": {
+    "kode": "001",
+    "nama": "Head Office",
+    "alamat1": "Jl. Raya Cakung Cilincing Kav. 203",
+    "alamat2": "Jakarta Timur 13910, Indonesia",
+    "phone": "+62 21 4683 3232",
+    "hotline": "+62 21 461 5466",
+    "maps": "https://maps.app.goo.gl/xawQe2JJEj3SNQAQ6"
+  },
+
+  "BJM": {
+    "kode": "002",
+    "nama": "Banjarmasin",
+    "alamat1": "Jl. A. Yani Km 22,8 No. 15 RT 01/RW 011",
+    "alamat2": "Kel. Landasan Ulin Utara, Kec. Liang Anggang, Kalimantan Selatan",
+    "phone": "+62 51 1200 1312",
+    "hotline": "+62 811 5569 222",
+    "maps": "https://maps.app.goo.gl/RWMowxbt3mgVuh8r5"
+  },
+
+  "PKU": {
+    "kode": "003",
+    "nama": "Pekanbaru",
+    "alamat1": "Jl. Siak 2 Km 17, Kel. Umban Sari, Kec. Rumbai",
+    "alamat2": "Pekanbaru 28266",
+    "phone": "+62 761 7877636/7637/7638",
+    "hotline": "+62 852 7651 4222",
+    "maps": "https://maps.app.goo.gl/QC2XWEwfRWsiwgzR9"
+  },
+
+  "MDN": {
+    "kode": "004",
+    "nama": "Medan",
+    "alamat1": "Jl. Sisingamangaraja Km 6,5",
+    "alamat2": "Medan 20147, Sumatera Utara",
+    "phone": "+62 61 5011 2385",
+    "hotline": "+62 821 6683 3222",
+    "maps": "https://maps.app.goo.gl/9Tozcord6CG8gGfh9"
+  },
+
+  "PLB": {
+    "kode": "005",
+    "nama": "Palembang",
+    "alamat1": "Jl. Soekarno Hatta No. 8, RT 49/RW 11",
+    "alamat2": "Kel. Demang Lebar Daun, Kec. Ilir Barat I, Palembang 30137, Sumatera Selatan",
+    "phone": "+62 71 1201 0216",
+    "hotline": "+62 851 0132 9222",
+    "maps": "https://maps.app.goo.gl/WTbWpvqAiFU2ZTG57"
+  },
+
+  "BPN": {
+    "kode": "006",
+    "nama": "Balikpapan",
+    "alamat1": "Jl. Mulawarman No. 36, RT 53, Kel. Manggar,",
+    "alamat2": "Kec. Balikpapan Timur, Balikpapan 76116, Kalimantan Timur",
+    "phone": "+62 542 - 746 659",
+    "hotline": "+62 851 0022 3322",
+    "maps": "https://maps.app.goo.gl/Gy5pwZx4dRe9GPGk9"
+  },
+
+ "SBY": {
+    "kode": "007",
+    "nama": "Surabaya",
+    "alamat1": "Jl. Margomulyo No. 18A, Surabaya 60186, Jawa Timur",
+    "alamat2": " ",
+    "phone": "+62 31-3310 1218",
+    "hotline": "+62 813 3671 1899",
+    "maps": "https://maps.app.goo.gl/KgKirQeQm4AYS5y37"
+   },
+
+  "PTK": {
+    "kode": "008",
+    "nama": "Pontianak",
+    "alamat1": "Jl. Arteri Supadio / Ayani 2",
+    "alamat2": "Kab. Kubu Raya, Pontianak",
+    "phone": "+62 561 800 1402",
+    "hotline": "+62 812 8742 9778",
+    "maps": ""
+  },
+
+  "CKD": {
+    "kode": "009",
+    "nama": "Cikande",
+    "alamat1": "Kp. Pasar Lama, Jl. Rangkas Bitung Km 37",
+    "alamat2": "RT/RW 02/01, Kel. Cikande, Kec. Cikande, Kab. Serang 42186",
+    "phone": "",
+    "hotline": "",
+    "maps": ""
+  },
+
+  "BLI": {
+    "kode": "010",
+    "nama": "Bali",
+    "alamat1": "Jl. By Pass Prof. Ida Bagus Mantra",
+    "alamat2": "Desa Ketewel, Kec. Sukawati, Gianyar Bali 80582",
+    "phone": "+62 361 3300295",
+    "hotline": "+62 813 5325 4212",
+    "maps": ""
+  },
+
+  "SMD": {
+    "kode": "015",
+    "nama": "Samarinda",
+    "alamat1": "Jl. HM Rifaddin No. 28",
+    "alamat2": "Simpang Pasir, Kec. Palaran, Samarinda 75251",
+    "phone": "+62 541 200372",
+    "hotline": "+62 813 5167 2528",
+    "maps": ""
+  },
+
+  "BRU": {
+    "kode": "016",
+    "nama": "Berau",
+    "alamat1": "Service Point Tanjung Redeb",
+    "alamat2": "Jl. Sultan Agung, Kel. Bedungun RT VI, Berau",
+    "phone": "+62 554 275 0678",
+    "hotline": "+62 882 0094 81401 / +62 897 195 6060",
+    "maps": ""
+  },
+
+  "KDR": {
+    "kode": "019",
+    "nama": "Kendari",
+    "alamat1": "Jl. DI Panjaitan No. 27",
+    "alamat2": "Kel. Wundudopi, Kec. Baruga, Kendari 93117",
+    "phone": "+62 401 3082927",
+    "hotline": "+62 852 1999 4707",
+    "maps": ""
+  },
+
+  "BTL": {
+    "kode": "024",
+    "nama": "Batulicin",
+    "alamat1": "Jl. Raya Kodeco Km 2, Gn. Antasari",
+    "alamat2": "Simpang Empat, Kab. Tanah Bumbu, Batulicin 72211",
+    "phone": "",
+    "hotline": "+62 811 5599 908",
+    "maps": ""
+  },
+
+  "MLK": {
+    "kode": "025",
+    "nama": "Melak",
+    "alamat1": "Komplek Business Centre Tinggi Diraja Blok A-04",
+    "alamat2": "Jl. Sendawar Raya, Kutai Barat, Kalimantan Timur",
+    "phone": "",
+    "hotline": "",
+    "maps": ""
+  },
+
+  "PLK": {
+    "kode": "026",
+    "nama": "Palangkaraya",
+    "alamat1": "Jl. Imam Bonjol No. 15, Kel. Langkai",
+    "alamat2": "Kec. Pahandut, Palangkaraya, Kalimantan Tengah 74974",
+    "phone": "",
+    "hotline": "",
+    "maps": ""
+  },
+
+  "GOR": {
+    "kode": "027",
+    "nama": "Gorontalo",
+    "alamat1": "Jl. Trans Sulawesi, Kel. Buntulia Selatan",
+    "alamat2": "Kec. Marisa, Kab. Pohuwato, Gorontalo",
+    "phone": "",
+    "hotline": "",
+    "maps": ""
+  }
+}

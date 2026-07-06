@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+
+.venv/
+venv/
+
+CSV
+*.csv
+
+.env
+
+template
+
+QR
